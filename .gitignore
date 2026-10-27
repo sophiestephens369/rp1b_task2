@@ -1,0 +1,7 @@
+*.fasta
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+.ipynb_checkpoints/
+
